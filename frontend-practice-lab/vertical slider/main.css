@@ -1,0 +1,133 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+.slide-container{
+     height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+
+}
+.slide-tracker{
+    height:100%;
+    width:100%;
+    position:relative;
+    display:flex;
+    flex-direction:row;
+    transition: transform 0.6s ease;
+    
+}
+.left-slide{
+    height:100%;
+    width:35%;
+    display:flex;
+    align-items:center;
+     justify-content:center;
+     position:relative;
+     overflow:hidden;
+    top:0;
+    left:0;
+}
+.left-slide> .slide-tracker>div{
+    height:100%;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+     flex-shrink: 0;
+}
+.Croissant h1{
+    font-family:'Playfair Display',serif;
+    color:#D4AF37;
+}
+.Croissant p{
+font-family:'Montserrat';
+    color:#E5E5E5;
+}
+.Danish h1{
+    font-family:'Cinzel';
+    color:#C5A059;
+}
+.Danish p{
+    font-family:'Lora';
+    color:#D1D1D1;
+}
+.Eclairs h1{
+
+font-family:'Cormorant Garamond';
+    color:#FFD700;
+}
+.Eclairs p{
+
+font-family:'Playfair Display';
+    color:#FDF5E6;
+}
+.Puff h1{
+    font-family:'Montserrat';
+    color:#B8860B;
+}
+.Puff p{
+    font-family:'Lora';
+    color:#CCCCCC;
+}
+.Muffin h1{
+    font-family:'Lora';
+    color:#E3B448;
+}
+.Muffin p{
+    font-family:'Montserrat';
+    color:#F5F5F5;
+}
+.Cones h1{
+    font-family:'Bodoni Moda';
+    color:#F9A602;
+}
+.Cones p{
+    font-family:'Montserrat';
+    color:#FFFFFF;
+}
+.right-slide{
+    height:100vh;
+    width:65%;
+    overflow:hidden;
+
+}
+.right-slide >.slide-tracker> div{
+    
+    height:100vh;
+    width:100%;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+     flex-shrink: 0;
+}/* Shared styles for both buttons */
+.left-btn, .right-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 100;
+    background: rgba(255,255,255,0.2);
+    border: 2px solid white;
+    color: white;
+    font-size: 18px;
+}
+
+/* Left button — LEFT side */
+.left-btn {
+    left: 500px;
+    transform: translateY(-75%);
+}
+
+/* Right button — RIGHT side */
+.right-btn {
+    left: 540px;
+    transform: translateY(-30%);
+}
