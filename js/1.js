@@ -1,0 +1,15 @@
+let sname="rose";
+let age=20;
+let marks={math:98,science:100,soc:78};
+let total=marks.math+marks.science+marks.soc;
+let avg =total/3;
+let passed=avg>=40;
+console.log(typeof sname);
+console.log(typeof age);
+console.log(typeof marks);
+console.log(typeof passed);
+console.log(`student:${sname}`);
+console.log(`age:${age}`);
+console.log(`total:${total}`);
+console.log( `average:${avg}`);
+console.log(`passed:${passed}`);
